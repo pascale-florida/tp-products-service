@@ -1,6 +1,6 @@
 products-service
 
-API REST de gestion de produits, développée avec **Spring Boot dans le cadre du TP « Construire une API REST avec Spring Boot » (Licence Informatique, ESIITECH).
+API REST de gestion de produits, développée avec Spring Boot dans le cadre du TP « Construire une API REST avec Spring Boot » (Licence Informatique, ESIITECH).
 
 L'API permet de créer, lire, modifier, supprimer et rechercher des produits, avec pagination, validation des données et gestion des erreurs au format `ProblemDetail`.
 
@@ -59,7 +59,7 @@ Installation et lancement
 
 L'API est alors disponible sur `http://localhost:8080`.
 
-## Documentation interactive (Swagger UI)
+Documentation interactive (Swagger UI)
 
 http://localhost:8080/swagger-ui.html
 
@@ -78,7 +78,7 @@ Base : `/api/v1/products`
 | DELETE | `/api/v1/products/{id}` | Supprimer un produit | 204 |
 | DELETE | `/api/v1/products` | Supprimer tous les produits | 204 |
 
-### Exemple : créer un produit
+Exemple : créer un produit
 
 Requête `POST /api/v1/products` :
 
@@ -101,20 +101,20 @@ Réponse `201 Created` :
 }
 ```
 
-### Règles de validation
+ Règles de validation
 
 - `name` : obligatoire, 100 caractères maximum
 - `description` : 200 caractères maximum
 - `price` : obligatoire
 
-### Gestion des erreurs
+Gestion des erreurs
 
 | Situation | Code | Titre |
 |---|---|---|
 | Produit introuvable | 404 | Ressource introuvable |
 | Données invalides | 400 | Validation échouée (avec un message par champ) |
 
-## Architecture
+Architecture
 
 Le projet est organisé en couches : chaque package a un seul rôle.
 
