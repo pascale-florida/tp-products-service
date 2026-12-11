@@ -13,6 +13,9 @@ public record ProductRequestDTO(
         String description,
 
         @NotNull(message = "Le prix du produit est obligatoire")
-        Double price
+        Double price,
+
+        @NotNull(message = "L'identifiant de la catégorie produit est obligatoire")
+        Long categoryId
 ) {
 }

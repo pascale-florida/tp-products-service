@@ -14,4 +14,10 @@ public interface ProductRepository extends JpaRepository<Product, Long> {
             "WHERE LOWER(p.name) LIKE LOWER(:keyword) OR LOWER(p.description) LIKE LOWER(:keyword) " +
             "ORDER BY p.name")
     Page<Product> search(@Param("keyword") String keyword, Pageable pageable);
+
+    // Spring Data devine la requête à partir du nom : where category_id = ?
+    Page<Product> findByCategoryId(Long categoryId, Pageable pageable);
+
+    // Compte les produits d'une catégorie
+    long countByCategoryId(Long categoryId);
 }

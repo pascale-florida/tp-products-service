@@ -14,6 +14,8 @@ public interface ProductService {
     List<ProductResponseDTO> getAllProducts();
     PageDTO<ProductResponseDTO> getAllProducts(int page, int size);
     PageDTO<ProductResponseDTO> searchProducts(String keyword, int page, int size);
+    PageDTO<ProductResponseDTO> getProductsByCategory(Long categoryId, int page, int size);
     void deleteProductById(Long id);
     void deleteAllProducts();
+
 }
